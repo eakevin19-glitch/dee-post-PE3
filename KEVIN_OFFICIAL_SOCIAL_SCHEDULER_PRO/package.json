@@ -1,0 +1,1 @@
+{"name":"kevin-official-social-scheduler-pro","private":true,"version":"2.0.0","workspaces":["client","server"],"scripts":{"install:all":"npm install","dev":"concurrently \"npm run dev -w server\" \"npm run dev -w client\"","build":"npm run build -w client && npm run build -w server","start":"npm run start -w server"},"devDependencies":{"concurrently":"^9.1.2"}}
